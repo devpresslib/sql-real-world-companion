@@ -1,0 +1,3 @@
+method,customers_found
+1. Raw NOT IN,0
+2. Correlated NOT EXISTS,18

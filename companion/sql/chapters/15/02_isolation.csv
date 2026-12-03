@@ -1,0 +1,3 @@
+isolation,reader_before,writer_committed,reader_after,reader_fresh
+READ COMMITTED,1,0,0,0
+REPEATABLE READ,1,0,1,0

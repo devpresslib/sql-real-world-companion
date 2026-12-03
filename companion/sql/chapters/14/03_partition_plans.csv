@@ -1,0 +1,3 @@
+predicate,scanned_children
+Direct range,partition_feb
+Month function,"partition_feb, partition_jan"

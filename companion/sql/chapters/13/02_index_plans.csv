@@ -1,0 +1,5 @@
+configuration,top_node,estimated_rows,actual_rows,loops
+Customer before,Seq Scan,25,25,1
+Completed before,Seq Scan,225733,225000,1
+Customer after,Bitmap Heap Scan,25,25,1
+Completed after,Seq Scan,225733,225000,1

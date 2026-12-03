@@ -1,0 +1,2 @@
+database_name,role_name,server_version_num,session_zone,active_schema
+lab,lab,170012,UTC,public

@@ -1,0 +1,7 @@
+ingest_id,order_id,disposition
+1,1,duplicate
+2,1,on time
+3,2,late
+4,3,invalid
+5,4,unknown customer
+6,5,invalid

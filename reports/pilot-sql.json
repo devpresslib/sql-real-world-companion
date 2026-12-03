@@ -1,0 +1,67 @@
+{
+  "status": "VERIFIED",
+  "server": "PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "fixture_rows": 9,
+  "query_count": 14,
+  "executions_per_query": 2,
+  "fixture_sha256": "d655b0e32ace3f3f053ba2b2bbf79a083cf05dd86bb69510d54cfff28d1fa61b",
+  "queries": {
+    "00_fixture": {
+      "sql_sha256": "ae11754d3d0d33e6800e9950f6e66c39de0383cf281e1a44d11e92ccbe430219",
+      "result_sha256": "d33470fb2346d87f7da7bc5379beaf92c719cfca987a7727aafdba45df2f237d"
+    },
+    "01_group": {
+      "sql_sha256": "b8c1b7af6877b18f86d88da551eb6492586e6b3e5f02f8d0247b7f924d46d712",
+      "result_sha256": "da400c6a1c7e884f1b919d9b869a2ce7e3bc5a0bf6bdddb6643eaf8206df852b"
+    },
+    "02_window": {
+      "sql_sha256": "b2a8e90345a225a71ec9ea59d48df042827d99c60ba24d834605365c079a9bf4",
+      "result_sha256": "185ef93f68c43b55ed6b8c54de2d8abd25d2f966406f993941f6aa46f6678850"
+    },
+    "03_ranks": {
+      "sql_sha256": "7e62f1dc3313a00b63caefb5fb8f80c939f635a6182b67a6cb34d8a588044818",
+      "result_sha256": "2aa7352b85dfbde94270ec9428ebfeabd8c737b209bff2904d2e3b8226997b80"
+    },
+    "04_neighbors": {
+      "sql_sha256": "2f40ef61f0a363f99b739a534c6080ac4d6298a936e456db7a07c1a1f9673144",
+      "result_sha256": "e2a9745829ba63335543163c93d7f65856a2e85b24f1affe910b337e934c7afb"
+    },
+    "05_running": {
+      "sql_sha256": "8b115559548f462bfd145364556acfc6c71b5c4e73f4c17faebe672db0341cf5",
+      "result_sha256": "69dd5f423a74a1b4001de27dca518e82244a5fbf621ec11b82624010d7db7af1"
+    },
+    "06_moving": {
+      "sql_sha256": "66958ad007b9e98d6ddb3e5d17cf849f0fa34639239913d50333ecaea27126a5",
+      "result_sha256": "b3f50feb3ef220ea88221103f72ec836bbdc8c40c8a7658c02b1b4e7fdf47fb8"
+    },
+    "07_values": {
+      "sql_sha256": "b486fc280b08f170695fa732e34eb708ab16094f3db1cc709cc17bc781fd9dc1",
+      "result_sha256": "c41d3e6db73163b02006cae90547f7ac7772aace34ef1f6dfa41faa77ae7791a"
+    },
+    "08_top": {
+      "sql_sha256": "48177e6a3664b844e0b56f56cf2121ebcdbeb2134ced8b331575b7bb41be6077",
+      "result_sha256": "90b88e3f27f199dcfacc31b9110b73548ad94b5887033c59a19b3678876cb559"
+    },
+    "09_date_range": {
+      "sql_sha256": "abce06ea2ea94eb5384ac76d4275a40e3d5a97a8151897b527f2ecb96e8a5979",
+      "result_sha256": "e9fd7aa7da3424bc0956466eaa09eb6070f20dabb938e0ebdf2537b46544a105"
+    },
+    "10_cutoff": {
+      "sql_sha256": "94313fdbb93174f7fec522a8ca80f35520c47e5158d3a76c7cf78f645f3af4f9",
+      "result_sha256": "e88192b2037a0515d127bc31f18e4c581103cb781303349b5dab73bbd0ac35b2"
+    },
+    "11_boundary": {
+      "sql_sha256": "3ccc928007c8bfbfb11933a866da9bb6fc5df17c2286b4618519bdc2fa38cefe",
+      "result_sha256": "24082881cee51f38d9cd103eb3f654ae3d6f735e7d32e22237a730b259b459ab"
+    },
+    "12_count": {
+      "sql_sha256": "8bfac4268a79d9f13b45e2415ac4ec812b32b3cd87a275ff8f7d2e2e941badc8",
+      "result_sha256": "9a316da95da0d199d8f4afe4cbdca1af1a55bc604c7dacfeb44a173b5fa8c6d7"
+    },
+    "13_opening_history": {
+      "sql_sha256": "b5e7b6154144c9fc0ed7fd143d5780f101a9eed8464722d9d38790dc3faab406",
+      "result_sha256": "1cc0bf04988401a0952f8dd8f0332dd72fed41c7f0ff7cbf5ac7de030acc849b"
+    }
+  },
+  "timing": "No performance measurements were taken."
+}

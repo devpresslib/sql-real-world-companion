@@ -1,0 +1,3 @@
+status,orders,shipped_orders,unshipped_orders
+cancelled,12,0,12
+complete,108,92,16

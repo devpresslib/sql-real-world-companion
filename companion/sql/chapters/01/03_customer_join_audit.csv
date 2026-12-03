@@ -1,0 +1,4 @@
+input,line_rows,gross_cents
+1. Baseline,4,53200
+2. Clean customer,4,53200
+3. Duplicate customer,8,106400

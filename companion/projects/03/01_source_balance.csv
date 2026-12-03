@@ -1,0 +1,2 @@
+expected_fact_rows,distinct_fact_keys,observed_sale_dates,expected_gross_cents
+216,216,5,4737852

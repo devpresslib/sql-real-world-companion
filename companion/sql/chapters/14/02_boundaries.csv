@@ -1,0 +1,5 @@
+label,february_utc
+start,t
+just_before_end,t
+end,f
+same_instant_as_end,f

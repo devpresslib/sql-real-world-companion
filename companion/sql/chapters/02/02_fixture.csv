@@ -1,0 +1,5 @@
+relation,rows
+customers,24
+order_items,240
+orders,120
+staging_orders,6

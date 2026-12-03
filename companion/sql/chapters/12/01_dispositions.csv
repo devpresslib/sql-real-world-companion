@@ -1,0 +1,7 @@
+ingest_id,order_id,disposition,accepted
+1,1,duplicate,f
+2,1,on_time,t
+3,2,late,t
+4,3,invalid,f
+5,4,unknown_customer,f
+6,5,invalid,f
